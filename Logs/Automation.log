@@ -1,0 +1,158 @@
+2026-07-13 16:12:41,859 [main] INFO  com.blazedemo.utils.LoggerUtility - Chrome Browser Launched Successfully.
+2026-07-13 16:12:43,041 [main] INFO  com.blazedemo.utils.LoggerUtility - BlazeDemo application launched.
+2026-07-13 16:12:43,101 [main] INFO  com.blazedemo.utils.LoggerUtility - Home page verified successfully.
+2026-07-13 16:12:43,288 [main] INFO  com.blazedemo.utils.LoggerUtility - Browser Closed Successfully.
+2026-07-13 16:18:33,233 [main] INFO  com.blazedemo.utils.LoggerUtility - Chrome Browser Launched Successfully.
+2026-07-13 16:18:35,246 [main] INFO  com.blazedemo.utils.LoggerUtility - BlazeDemo application launched.
+2026-07-13 16:18:35,303 [main] INFO  com.blazedemo.utils.LoggerUtility - Home page verified successfully.
+2026-07-13 16:18:35,558 [main] INFO  com.blazedemo.utils.LoggerUtility - Browser Closed Successfully.
+2026-07-13 16:58:30,730 [main] INFO  com.blazedemo.utils.LoggerUtility - Execution Started
+2026-07-13 16:58:36,020 [main] INFO  com.blazedemo.utils.LoggerUtility - Chrome Browser Launched Successfully.
+2026-07-13 16:58:36,054 [main] INFO  com.blazedemo.utils.LoggerUtility - verifyHomePage Started
+2026-07-13 16:58:37,818 [main] INFO  com.blazedemo.utils.LoggerUtility - BlazeDemo application launched.
+2026-07-13 16:58:47,930 [main] ERROR com.blazedemo.utils.LoggerUtility - verifyHomePage Failed
+2026-07-13 16:58:48,481 [main] INFO  com.blazedemo.utils.LoggerUtility - Browser Closed Successfully.
+2026-07-13 16:58:48,501 [main] INFO  com.blazedemo.utils.LoggerUtility - searchFlight Started
+2026-07-13 16:58:48,502 [main] WARN  com.blazedemo.utils.LoggerUtility - searchFlight Skipped
+2026-07-13 16:58:49,453 [main] INFO  com.blazedemo.utils.LoggerUtility - Execution Finished
+2026-07-13 18:38:03,832 [main] INFO  com.blazedemo.utils.LoggerUtility - Execution Started
+2026-07-13 18:38:12,199 [main] INFO  com.blazedemo.utils.LoggerUtility - Chrome Browser Launched Successfully.
+2026-07-13 18:38:12,217 [main] INFO  com.blazedemo.utils.LoggerUtility - verifyHomePage Started
+2026-07-13 18:38:14,148 [main] INFO  com.blazedemo.utils.LoggerUtility - BlazeDemo application launched.
+2026-07-13 18:38:24,200 [main] ERROR com.blazedemo.utils.LoggerUtility - Exception : no such element: Unable to locate element: {"method":"css selector","selector":"*[name='Port']"}
+  (Session info: chrome=150.0.7871.101)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.44.0', revision: 'da2039b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f19bfd43c0514cee8523290b2e5dbdad, findElement {value=Port, using=name}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 150.0.7871.101, chrome: {chromedriverVersion: 150.0.7871.115 (25f5b661e5b..., userDataDir: C:\Users\Ashwin\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56709}, goog:processID: 19864, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56709/devtoo..., se:cdpVersion: 150.0.7871.101, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f19bfd43c0514cee8523290b2e5dbdad
+2026-07-13 18:38:24,216 [main] ERROR com.blazedemo.utils.LoggerUtility - verifyHomePage Failed
+2026-07-13 18:38:24,623 [main] INFO  com.blazedemo.utils.LoggerUtility - Browser Closed Successfully.
+2026-07-13 18:38:24,634 [main] INFO  com.blazedemo.utils.LoggerUtility - searchFlight Started
+2026-07-13 18:38:24,634 [main] WARN  com.blazedemo.utils.LoggerUtility - searchFlight Skipped
+2026-07-13 18:38:24,973 [main] INFO  com.blazedemo.utils.LoggerUtility - Execution Finished
+2026-07-13 18:47:32,602 [main] INFO  com.blazedemo.utils.LoggerUtility - Chrome Browser Launched Successfully.
+2026-07-13 18:47:34,455 [main] INFO  com.blazedemo.utils.LoggerUtility - BlazeDemo application launched.
+2026-07-13 18:47:44,745 [main] INFO  com.blazedemo.utils.LoggerUtility - Browser Closed Successfully.
+2026-07-13 18:48:57,056 [main] INFO  com.blazedemo.utils.LoggerUtility - Chrome Browser Launched Successfully.
+2026-07-13 18:49:00,081 [main] INFO  com.blazedemo.utils.LoggerUtility - BlazeDemo application launched.
+2026-07-13 18:49:10,285 [main] INFO  com.blazedemo.utils.LoggerUtility - Browser Closed Successfully.
+2026-07-13 18:53:44,221 [main] INFO  com.blazedemo.utils.LoggerUtility - Execution Started
+2026-07-13 18:53:45,469 [main] INFO  com.blazedemo.utils.LoggerUtility - Chrome Browser Launched Successfully.
+2026-07-13 18:53:45,488 [main] INFO  com.blazedemo.utils.LoggerUtility - verifyHomePage Started
+2026-07-13 18:53:47,366 [main] INFO  com.blazedemo.utils.LoggerUtility - BlazeDemo application launched.
+2026-07-13 18:53:57,447 [main] ERROR com.blazedemo.utils.LoggerUtility - Test Failed : no such element: Unable to locate element: {"method":"css selector","selector":"*[name='Port']"}
+  (Session info: chrome=150.0.7871.101)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.44.0', revision: 'da2039b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [cd1e8f24aa176afc6f06706b69bed6e3, findElement {using=name, value=Port}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 150.0.7871.101, chrome: {chromedriverVersion: 150.0.7871.115 (25f5b661e5b..., userDataDir: C:\Users\Ashwin\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57373}, goog:processID: 16632, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57373/devtoo..., se:cdpVersion: 150.0.7871.101, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: cd1e8f24aa176afc6f06706b69bed6e3
+2026-07-13 18:53:57,561 [main] INFO  com.blazedemo.utils.LoggerUtility - Screenshot captured successfully.
+2026-07-13 18:53:57,753 [main] INFO  com.blazedemo.utils.LoggerUtility - Browser Closed Successfully.
+2026-07-13 18:53:57,766 [main] INFO  com.blazedemo.utils.LoggerUtility - searchFlight Started
+2026-07-13 18:53:57,767 [main] WARN  com.blazedemo.utils.LoggerUtility - searchFlight Skipped
+2026-07-13 18:53:58,016 [main] INFO  com.blazedemo.utils.LoggerUtility - Execution Finished
+2026-07-13 19:15:44,516 [main] INFO  com.blazedemo.utils.LoggerUtility - Execution Started
+2026-07-13 19:15:46,295 [main] INFO  com.blazedemo.utils.LoggerUtility - Chrome Browser Launched Successfully.
+2026-07-13 19:15:46,319 [main] INFO  com.blazedemo.utils.LoggerUtility - verifyHomePage Started
+2026-07-13 19:15:48,237 [main] INFO  com.blazedemo.utils.LoggerUtility - BlazeDemo application launched.
+2026-07-13 19:15:48,305 [main] ERROR com.blazedemo.utils.LoggerUtility - Test Failed : Assertion Failed Intentionally expected [true] but found [false]
+2026-07-13 19:15:48,468 [main] INFO  com.blazedemo.utils.LoggerUtility - Screenshot captured successfully.
+2026-07-13 19:15:48,647 [main] INFO  com.blazedemo.utils.LoggerUtility - Browser Closed Successfully.
+2026-07-13 19:15:48,659 [main] INFO  com.blazedemo.utils.LoggerUtility - searchFlight Started
+2026-07-13 19:15:48,659 [main] WARN  com.blazedemo.utils.LoggerUtility - searchFlight Skipped
+2026-07-13 19:15:48,668 [main] INFO  com.blazedemo.utils.LoggerUtility - testCase1 Started
+2026-07-13 19:15:48,669 [main] WARN  com.blazedemo.utils.LoggerUtility - testCase1 Skipped
+2026-07-13 19:15:48,673 [main] INFO  com.blazedemo.utils.LoggerUtility - testCase2 Started
+2026-07-13 19:15:48,674 [main] WARN  com.blazedemo.utils.LoggerUtility - testCase2 Skipped
+2026-07-13 19:15:48,680 [main] INFO  com.blazedemo.utils.LoggerUtility - testCase3 Started
+2026-07-13 19:15:48,681 [main] WARN  com.blazedemo.utils.LoggerUtility - testCase3 Skipped
+2026-07-13 19:15:48,691 [main] INFO  com.blazedemo.utils.LoggerUtility - testCase4 Started
+2026-07-13 19:15:48,692 [main] WARN  com.blazedemo.utils.LoggerUtility - testCase4 Skipped
+2026-07-13 19:15:48,697 [main] INFO  com.blazedemo.utils.LoggerUtility - testCase4 Started
+2026-07-13 19:15:48,698 [main] WARN  com.blazedemo.utils.LoggerUtility - testCase4 Skipped
+2026-07-13 19:15:48,705 [main] INFO  com.blazedemo.utils.LoggerUtility - testCase4 Started
+2026-07-13 19:15:48,705 [main] WARN  com.blazedemo.utils.LoggerUtility - testCase4 Skipped
+2026-07-13 19:15:49,107 [main] INFO  com.blazedemo.utils.LoggerUtility - Execution Finished
+2026-07-13 19:17:22,049 [main] INFO  com.blazedemo.utils.LoggerUtility - Execution Started
+2026-07-13 19:17:23,321 [main] INFO  com.blazedemo.utils.LoggerUtility - Chrome Browser Launched Successfully.
+2026-07-13 19:17:23,336 [main] INFO  com.blazedemo.utils.LoggerUtility - verifyHomePage Started
+2026-07-13 19:17:25,196 [main] INFO  com.blazedemo.utils.LoggerUtility - BlazeDemo application launched.
+2026-07-13 19:17:25,255 [main] ERROR com.blazedemo.utils.LoggerUtility - Test Failed : Assertion Failed Intentionally expected [true] but found [false]
+2026-07-13 19:17:25,386 [main] INFO  com.blazedemo.utils.LoggerUtility - Screenshot captured successfully.
+2026-07-13 19:17:25,714 [main] INFO  com.blazedemo.utils.LoggerUtility - Browser Closed Successfully.
+2026-07-13 19:17:25,729 [main] INFO  com.blazedemo.utils.LoggerUtility - searchFlight Started
+2026-07-13 19:17:25,730 [main] WARN  com.blazedemo.utils.LoggerUtility - searchFlight Skipped
+2026-07-13 19:17:25,739 [main] INFO  com.blazedemo.utils.LoggerUtility - testCase1 Started
+2026-07-13 19:17:25,740 [main] WARN  com.blazedemo.utils.LoggerUtility - testCase1 Skipped
+2026-07-13 19:17:25,749 [main] INFO  com.blazedemo.utils.LoggerUtility - testCase2 Started
+2026-07-13 19:17:25,749 [main] WARN  com.blazedemo.utils.LoggerUtility - testCase2 Skipped
+2026-07-13 19:17:25,760 [main] INFO  com.blazedemo.utils.LoggerUtility - testCase3 Started
+2026-07-13 19:17:25,760 [main] WARN  com.blazedemo.utils.LoggerUtility - testCase3 Skipped
+2026-07-13 19:17:25,774 [main] INFO  com.blazedemo.utils.LoggerUtility - testCase4 Started
+2026-07-13 19:17:25,774 [main] WARN  com.blazedemo.utils.LoggerUtility - testCase4 Skipped
+2026-07-13 19:17:25,783 [main] INFO  com.blazedemo.utils.LoggerUtility - testCase4 Started
+2026-07-13 19:17:25,784 [main] WARN  com.blazedemo.utils.LoggerUtility - testCase4 Skipped
+2026-07-13 19:17:25,797 [main] INFO  com.blazedemo.utils.LoggerUtility - testCase4 Started
+2026-07-13 19:17:25,798 [main] WARN  com.blazedemo.utils.LoggerUtility - testCase4 Skipped
+2026-07-13 19:17:26,066 [main] INFO  com.blazedemo.utils.LoggerUtility - Execution Finished
+2026-07-13 19:22:15,717 [main] INFO  com.blazedemo.utils.LoggerUtility - Execution Started
+2026-07-13 19:22:17,031 [main] INFO  com.blazedemo.utils.LoggerUtility - Chrome Browser Launched Successfully.
+2026-07-13 19:22:17,053 [main] INFO  com.blazedemo.utils.LoggerUtility - verifyHomePage Started
+2026-07-13 19:22:20,180 [main] INFO  com.blazedemo.utils.LoggerUtility - BlazeDemo application launched.
+2026-07-13 19:22:20,230 [main] ERROR com.blazedemo.utils.LoggerUtility - Test Failed : Assertion Failed Intentionally expected [true] but found [false]
+2026-07-13 19:22:20,366 [main] INFO  com.blazedemo.utils.LoggerUtility - Screenshot captured successfully.
+2026-07-13 19:22:20,366 [main] INFO  com.blazedemo.utils.LoggerUtility - Browser Closed Successfully.
+2026-07-13 19:22:21,452 [main] INFO  com.blazedemo.utils.LoggerUtility - Chrome Browser Launched Successfully.
+2026-07-13 19:22:21,454 [main] INFO  com.blazedemo.utils.LoggerUtility - searchFlight Started
+2026-07-13 19:22:22,972 [main] INFO  com.blazedemo.utils.LoggerUtility - BlazeDemo application launched.
+2026-07-13 19:22:23,858 [main] ERROR com.blazedemo.utils.LoggerUtility - Assertion Failed : Title verification failed expected [true] but found [false]
+2026-07-13 19:22:23,862 [main] ERROR com.blazedemo.utils.LoggerUtility - Test Failed : Title verification failed expected [true] but found [false]
+2026-07-13 19:22:24,027 [main] INFO  com.blazedemo.utils.LoggerUtility - Screenshot captured successfully.
+2026-07-13 19:22:24,030 [main] INFO  com.blazedemo.utils.LoggerUtility - Browser Closed Successfully.
+2026-07-13 19:22:24,976 [main] INFO  com.blazedemo.utils.LoggerUtility - Chrome Browser Launched Successfully.
+2026-07-13 19:22:24,979 [main] INFO  com.blazedemo.utils.LoggerUtility - testCase1 Started
+2026-07-13 19:22:26,568 [main] INFO  com.blazedemo.utils.LoggerUtility - Executing Test Case 1 - Blank Credit Card
+2026-07-13 19:22:29,546 [main] INFO  com.blazedemo.utils.LoggerUtility - Test Case 1 Completed
+2026-07-13 19:22:29,546 [main] INFO  com.blazedemo.utils.LoggerUtility - testCase1 Passed
+2026-07-13 19:22:29,549 [main] INFO  com.blazedemo.utils.LoggerUtility - Browser Closed Successfully.
+2026-07-13 19:22:30,512 [main] INFO  com.blazedemo.utils.LoggerUtility - Chrome Browser Launched Successfully.
+2026-07-13 19:22:30,514 [main] INFO  com.blazedemo.utils.LoggerUtility - testCase2 Started
+2026-07-13 19:22:32,284 [main] INFO  com.blazedemo.utils.LoggerUtility - Executing Test Case 2 - Invalid Credit Card
+2026-07-13 19:22:38,151 [main] INFO  com.blazedemo.utils.LoggerUtility - Test Case 2 Completed
+2026-07-13 19:22:38,151 [main] INFO  com.blazedemo.utils.LoggerUtility - testCase2 Passed
+2026-07-13 19:22:38,151 [main] INFO  com.blazedemo.utils.LoggerUtility - Browser Closed Successfully.
+2026-07-13 19:22:39,222 [main] INFO  com.blazedemo.utils.LoggerUtility - Chrome Browser Launched Successfully.
+2026-07-13 19:22:39,224 [main] INFO  com.blazedemo.utils.LoggerUtility - testCase3 Started
+2026-07-13 19:22:40,613 [main] INFO  com.blazedemo.utils.LoggerUtility - Executing Test Case 3 - Same Departure and Destination
+2026-07-13 19:23:00,857 [main] ERROR com.blazedemo.utils.LoggerUtility - Test Failed : Cannot locate option with text: Boston
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.44.0', revision: 'da2039b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: driver.version: unknown
+2026-07-13 19:23:00,964 [main] INFO  com.blazedemo.utils.LoggerUtility - Screenshot captured successfully.
+2026-07-13 19:23:00,966 [main] INFO  com.blazedemo.utils.LoggerUtility - Browser Closed Successfully.
+2026-07-13 19:23:02,036 [main] INFO  com.blazedemo.utils.LoggerUtility - Chrome Browser Launched Successfully.
+2026-07-13 19:23:02,039 [main] INFO  com.blazedemo.utils.LoggerUtility - testCase4 Started
+2026-07-13 19:23:03,407 [main] INFO  com.blazedemo.utils.LoggerUtility - Executing Data Driven Test
+2026-07-13 19:23:06,218 [main] INFO  com.blazedemo.utils.LoggerUtility - Booking completed successfully.
+2026-07-13 19:23:06,218 [main] INFO  com.blazedemo.utils.LoggerUtility - testCase4 Passed
+2026-07-13 19:23:06,223 [main] INFO  com.blazedemo.utils.LoggerUtility - Browser Closed Successfully.
+2026-07-13 19:23:07,231 [main] INFO  com.blazedemo.utils.LoggerUtility - Chrome Browser Launched Successfully.
+2026-07-13 19:23:07,233 [main] INFO  com.blazedemo.utils.LoggerUtility - testCase4 Started
+2026-07-13 19:23:08,666 [main] INFO  com.blazedemo.utils.LoggerUtility - Executing Data Driven Test
+2026-07-13 19:23:11,637 [main] INFO  com.blazedemo.utils.LoggerUtility - Booking completed successfully.
+2026-07-13 19:23:11,638 [main] INFO  com.blazedemo.utils.LoggerUtility - testCase4 Passed
+2026-07-13 19:23:11,640 [main] INFO  com.blazedemo.utils.LoggerUtility - Browser Closed Successfully.
+2026-07-13 19:23:12,719 [main] INFO  com.blazedemo.utils.LoggerUtility - Chrome Browser Launched Successfully.
+2026-07-13 19:23:12,721 [main] INFO  com.blazedemo.utils.LoggerUtility - testCase4 Started
+2026-07-13 19:23:14,247 [main] INFO  com.blazedemo.utils.LoggerUtility - Executing Data Driven Test
+2026-07-13 19:23:17,076 [main] INFO  com.blazedemo.utils.LoggerUtility - Booking completed successfully.
+2026-07-13 19:23:17,076 [main] INFO  com.blazedemo.utils.LoggerUtility - testCase4 Passed
+2026-07-13 19:23:17,080 [main] INFO  com.blazedemo.utils.LoggerUtility - Browser Closed Successfully.
+2026-07-13 19:23:17,485 [main] INFO  com.blazedemo.utils.LoggerUtility - Execution Finished

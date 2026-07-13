@@ -1,0 +1,42 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "https://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="https://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+<title>TestNG Report</title>
+<style type="text/css">table {margin-bottom:10px;border-collapse:collapse;empty-cells:show}th,td {border:1px solid #009;padding:.25em .5em}th {vertical-align:bottom}td {vertical-align:top}table a {font-weight:bold}.stripe td {background-color: #E6EBF9}.num {text-align:right}.passedodd td {background-color: #3F3}.passedeven td {background-color: #0A0}.skippedodd td {background-color: #DDD}.skippedeven td {background-color: #CCC}.failedodd td,.attn {background-color: #F33}.failedeven td,.stripe .attn {background-color: #D00}.stacktrace {white-space:pre;font-family:monospace}.totop {font-size:85%;text-align:center;border-bottom:2px solid #000}.invisible {display:none}</style>
+</head>
+<body>
+<table>
+<tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
+<tr><th colspan="8">Suite</th></tr>
+<tr><td><a href="#t0">Test</a></td><td class="num">5</td><td class="num">0</td><td class="num">0</td><td class="num attn">3</td><td class="num">61,822</td><td></td><td></td></tr>
+</table>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Test &#8212; failed</th></tr><tr class="failedeven"><td rowspan="2">com.blazedemo.tests.FlightBookingTest1</td><td><a href="#m0">searchFlight</a></td><td rowspan="1">1783950741453</td><td rowspan="1">2405</td></tr><tr class="failedeven"><td><a href="#m1">verifyHomePage</a></td><td rowspan="1">1783950737034</td><td rowspan="1">3196</td></tr><tr class="failedodd"><td rowspan="1">com.blazedemo.tests.FlightBookingTest2</td><td><a href="#m2">testCase3</a></td><td rowspan="1">1783950759222</td><td rowspan="1">21635</td></tr><tr><th colspan="4">Test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="2">com.blazedemo.tests.FlightBookingTest2</td><td><a href="#m3">testCase1</a></td><td rowspan="1">1783950744976</td><td rowspan="1">4570</td></tr><tr class="passedeven"><td><a href="#m4">testCase2</a></td><td rowspan="1">1783950750513</td><td rowspan="1">7638</td></tr><tr class="passedodd"><td rowspan="3">com.blazedemo.tests.FlightBookingTest3</td><td><a href="#m5">testCase4</a></td><td rowspan="3">1783950787232</td><td rowspan="3">4405</td></tr><tr class="passedodd"><td><a href="#m6">testCase4</a></td></tr><tr class="passedodd"><td><a href="#m7">testCase4</a></td></tr></tbody>
+</table>
+<h2>Test</h2><h3 id="m0">com.blazedemo.tests.FlightBookingTest1#searchFlight</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Title verification failed expected [true] but found [false]
+	at com.blazedemo.tests.FlightBookingTest1.searchFlight(FlightBookingTest1.java:44)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">com.blazedemo.tests.FlightBookingTest1#verifyHomePage</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Assertion Failed Intentionally expected [true] but found [false]
+	at com.blazedemo.tests.FlightBookingTest1.verifyHomePage(FlightBookingTest1.java:27)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m2">com.blazedemo.tests.FlightBookingTest2#testCase3</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.NoSuchElementException: Cannot locate option with text: Boston
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.44.0&apos;, revision: &apos;da2039b&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: unknown
+	at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:400)
+	at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:128)
+	at com.blazedemo.pages.HomePage.selectToCity(HomePage.java:42)
+	at com.blazedemo.pages.HomePage.searchFlight(HomePage.java:53)
+	at com.blazedemo.tests.FlightBookingTest2.testCase3(FlightBookingTest2.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 25 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m3">com.blazedemo.tests.FlightBookingTest2#testCase1</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m4">com.blazedemo.tests.FlightBookingTest2#testCase2</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m5">com.blazedemo.tests.FlightBookingTest3#testCase4</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th><th>Parameter #3</th><th>Parameter #4</th><th>Parameter #5</th><th>Parameter #6</th><th>Parameter #7</th><th>Parameter #8</th><th>Parameter #9</th><th>Parameter #10</th><th>Parameter #11</th><th>Parameter #12</th></tr><tr class="param stripe"><td>Paris</td><td>Rome</td><td>David</td><td>Church Street</td><td>Mumbai</td><td>Maharashtra</td><td>400001</td><td>American Express</td><td>5555555555554444</td><td>10</td><td>2027</td><td>David</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m6">com.blazedemo.tests.FlightBookingTest3#testCase4</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th><th>Parameter #3</th><th>Parameter #4</th><th>Parameter #5</th><th>Parameter #6</th><th>Parameter #7</th><th>Parameter #8</th><th>Parameter #9</th><th>Parameter #10</th><th>Parameter #11</th><th>Parameter #12</th></tr><tr class="param stripe"><td>Boston</td><td>London</td><td>John Doe</td><td>MG Road</td><td>Bangalore</td><td>Karnataka</td><td>560001</td><td>Visa</td><td>4111111111111111</td><td>12</td><td>2028</td><td>John Doe</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m7">com.blazedemo.tests.FlightBookingTest3#testCase4</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th><th>Parameter #3</th><th>Parameter #4</th><th>Parameter #5</th><th>Parameter #6</th><th>Parameter #7</th><th>Parameter #8</th><th>Parameter #9</th><th>Parameter #10</th><th>Parameter #11</th><th>Parameter #12</th></tr><tr class="param stripe"><td>Mexico City</td><td>Berlin</td><td>Robert</td><td>Main Road</td><td>Chennai</td><td>Tamil Nadu</td><td>600001</td><td>Diner&apos;s Club</td><td>30569309025904</td><td>08</td><td>2029</td><td>Robert</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+</body>
+</html>

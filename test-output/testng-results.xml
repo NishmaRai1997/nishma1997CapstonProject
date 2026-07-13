@@ -1,0 +1,439 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="8" passed="5" failed="3" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-13T19:22:15 IST" name="Suite" finished-at="2026-07-13T19:23:17 IST" duration-ms="61822">
+    <groups>
+      <group name="datadriven">
+        <method signature="FlightBookingTest3.testCase4(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.blazedemo.tests.FlightBookingTest3@383dc82c]" name="testCase4" class="com.blazedemo.tests.FlightBookingTest3"/>
+      </group> <!-- datadriven -->
+      <group name="functional">
+        <method signature="FlightBookingTest1.searchFlight()[pri:2, instance:com.blazedemo.tests.FlightBookingTest1@2d29b4ee]" name="searchFlight" class="com.blazedemo.tests.FlightBookingTest1"/>
+      </group> <!-- functional -->
+      <group name="negative">
+        <method signature="FlightBookingTest2.testCase1()[pri:1, instance:com.blazedemo.tests.FlightBookingTest2@3214ee6]" name="testCase1" class="com.blazedemo.tests.FlightBookingTest2"/>
+        <method signature="FlightBookingTest2.testCase2()[pri:2, instance:com.blazedemo.tests.FlightBookingTest2@3214ee6]" name="testCase2" class="com.blazedemo.tests.FlightBookingTest2"/>
+        <method signature="FlightBookingTest2.testCase3()[pri:3, instance:com.blazedemo.tests.FlightBookingTest2@3214ee6]" name="testCase3" class="com.blazedemo.tests.FlightBookingTest2"/>
+      </group> <!-- negative -->
+      <group name="smoke">
+        <method signature="FlightBookingTest1.verifyHomePage()[pri:1, instance:com.blazedemo.tests.FlightBookingTest1@2d29b4ee]" name="verifyHomePage" class="com.blazedemo.tests.FlightBookingTest1"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2026-07-13T19:22:15 IST" name="Test" finished-at="2026-07-13T19:23:17 IST" duration-ms="61822">
+      <class name="com.blazedemo.tests.FlightBookingTest1">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.blazedemo.tests.FlightBookingTest1@2d29b4ee]" started-at="2026-07-13T19:22:15 IST" name="setUp" finished-at="2026-07-13T19:22:17 IST" duration-ms="1286" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyHomePage()[pri:1, instance:com.blazedemo.tests.FlightBookingTest1@2d29b4ee]" started-at="2026-07-13T19:22:17 IST" name="verifyHomePage" finished-at="2026-07-13T19:22:20 IST" duration-ms="3196" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Assertion Failed Intentionally expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Assertion Failed Intentionally expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.blazedemo.tests.FlightBookingTest1.verifyHomePage(FlightBookingTest1.java:27)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomePage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.blazedemo.tests.FlightBookingTest1@2d29b4ee]" started-at="2026-07-13T19:22:20 IST" name="tearDown" finished-at="2026-07-13T19:22:20 IST" duration-ms="204" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.blazedemo.tests.FlightBookingTest1@2d29b4ee]" started-at="2026-07-13T19:22:20 IST" name="setUp" finished-at="2026-07-13T19:22:21 IST" duration-ms="879" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="searchFlight()[pri:2, instance:com.blazedemo.tests.FlightBookingTest1@2d29b4ee]" started-at="2026-07-13T19:22:21 IST" name="searchFlight" finished-at="2026-07-13T19:22:23 IST" duration-ms="2405" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Title verification failed expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Title verification failed expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.blazedemo.tests.FlightBookingTest1.searchFlight(FlightBookingTest1.java:44)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchFlight -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.blazedemo.tests.FlightBookingTest1@2d29b4ee]" started-at="2026-07-13T19:22:24 IST" name="tearDown" finished-at="2026-07-13T19:22:24 IST" duration-ms="158" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.blazedemo.tests.FlightBookingTest1 -->
+      <class name="com.blazedemo.tests.FlightBookingTest3">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.blazedemo.tests.FlightBookingTest3@383dc82c]" started-at="2026-07-13T19:23:01 IST" name="setUp" finished-at="2026-07-13T19:23:02 IST" duration-ms="861" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCase4(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.blazedemo.tests.FlightBookingTest3@383dc82c]" started-at="2026-07-13T19:23:02 IST" name="testCase4" data-provider="bookingData" finished-at="2026-07-13T19:23:06 IST" duration-ms="4181" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Boston]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[London]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[John Doe]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[MG Road]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Bangalore]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[Karnataka]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[560001]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[Visa]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[4111111111111111]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[12]]>
+              </value>
+            </param>
+            <param index="10">
+              <value>
+                <![CDATA[2028]]>
+              </value>
+            </param>
+            <param index="11">
+              <value>
+                <![CDATA[John Doe]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase4 -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.blazedemo.tests.FlightBookingTest3@383dc82c]" started-at="2026-07-13T19:23:06 IST" name="tearDown" finished-at="2026-07-13T19:23:06 IST" duration-ms="180" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.blazedemo.tests.FlightBookingTest3@383dc82c]" started-at="2026-07-13T19:23:06 IST" name="setUp" finished-at="2026-07-13T19:23:07 IST" duration-ms="828" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCase4(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.blazedemo.tests.FlightBookingTest3@383dc82c]" started-at="2026-07-13T19:23:07 IST" name="testCase4" data-provider="bookingData" finished-at="2026-07-13T19:23:11 IST" duration-ms="4405" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Paris]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Rome]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[David]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Church Street]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Mumbai]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[Maharashtra]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[400001]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[American Express]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[5555555555554444]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[10]]>
+              </value>
+            </param>
+            <param index="10">
+              <value>
+                <![CDATA[2027]]>
+              </value>
+            </param>
+            <param index="11">
+              <value>
+                <![CDATA[David]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase4 -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.blazedemo.tests.FlightBookingTest3@383dc82c]" started-at="2026-07-13T19:23:11 IST" name="tearDown" finished-at="2026-07-13T19:23:11 IST" duration-ms="164" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.blazedemo.tests.FlightBookingTest3@383dc82c]" started-at="2026-07-13T19:23:11 IST" name="setUp" finished-at="2026-07-13T19:23:12 IST" duration-ms="914" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCase4(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.blazedemo.tests.FlightBookingTest3@383dc82c]" started-at="2026-07-13T19:23:12 IST" name="testCase4" data-provider="bookingData" finished-at="2026-07-13T19:23:17 IST" duration-ms="4357" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Mexico City]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Berlin]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Robert]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Main Road]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Chennai]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[Tamil Nadu]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[600001]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[Diner's Club]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[30569309025904]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[08]]>
+              </value>
+            </param>
+            <param index="10">
+              <value>
+                <![CDATA[2029]]>
+              </value>
+            </param>
+            <param index="11">
+              <value>
+                <![CDATA[Robert]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase4 -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.blazedemo.tests.FlightBookingTest3@383dc82c]" started-at="2026-07-13T19:23:17 IST" name="tearDown" finished-at="2026-07-13T19:23:17 IST" duration-ms="152" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.blazedemo.tests.FlightBookingTest3 -->
+      <class name="com.blazedemo.tests.FlightBookingTest2">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.blazedemo.tests.FlightBookingTest2@3214ee6]" started-at="2026-07-13T19:22:24 IST" name="setUp" finished-at="2026-07-13T19:22:24 IST" duration-ms="786" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCase1()[pri:1, instance:com.blazedemo.tests.FlightBookingTest2@3214ee6]" started-at="2026-07-13T19:22:24 IST" name="testCase1" finished-at="2026-07-13T19:22:29 IST" duration-ms="4570" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase1 -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.blazedemo.tests.FlightBookingTest2@3214ee6]" started-at="2026-07-13T19:22:29 IST" name="tearDown" finished-at="2026-07-13T19:22:29 IST" duration-ms="150" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.blazedemo.tests.FlightBookingTest2@3214ee6]" started-at="2026-07-13T19:22:29 IST" name="setUp" finished-at="2026-07-13T19:22:30 IST" duration-ms="812" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCase2()[pri:2, instance:com.blazedemo.tests.FlightBookingTest2@3214ee6]" started-at="2026-07-13T19:22:30 IST" name="testCase2" finished-at="2026-07-13T19:22:38 IST" duration-ms="7638" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase2 -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.blazedemo.tests.FlightBookingTest2@3214ee6]" started-at="2026-07-13T19:22:38 IST" name="tearDown" finished-at="2026-07-13T19:22:38 IST" duration-ms="166" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.blazedemo.tests.FlightBookingTest2@3214ee6]" started-at="2026-07-13T19:22:38 IST" name="setUp" finished-at="2026-07-13T19:22:39 IST" duration-ms="904" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCase3()[pri:3, instance:com.blazedemo.tests.FlightBookingTest2@3214ee6]" started-at="2026-07-13T19:22:39 IST" name="testCase3" finished-at="2026-07-13T19:23:00 IST" duration-ms="21635" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[Cannot locate option with text: Boston
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.44.0', revision: 'da2039b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: driver.version: unknown]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: Cannot locate option with text: Boston
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.44.0', revision: 'da2039b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: driver.version: unknown
+at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:400)
+at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:128)
+at com.blazedemo.pages.HomePage.selectToCity(HomePage.java:42)
+at com.blazedemo.pages.HomePage.searchFlight(HomePage.java:53)
+at com.blazedemo.tests.FlightBookingTest2.testCase3(FlightBookingTest2.java:95)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase3 -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.blazedemo.tests.FlightBookingTest2@3214ee6]" started-at="2026-07-13T19:23:00 IST" name="tearDown" finished-at="2026-07-13T19:23:01 IST" duration-ms="208" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.blazedemo.tests.FlightBookingTest2 -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
